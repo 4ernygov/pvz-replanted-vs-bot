@@ -1,0 +1,243 @@
+{
+  "display": {
+    "expected_width": 1920,
+    "expected_height": 1080,
+    "monitor": 1,
+    "auto_scale_coordinates": true,
+    "hud": {
+      "x": 1510,
+      "y": 18,
+      "width": 392,
+      "height": 825
+    }
+  },
+  "game": {
+    "title_contains": "Plants vs. Zombies",
+    "board_px": [
+      444,
+      318,
+      1007,
+      701
+    ],
+    "rows": 5,
+    "cols": 9,
+    "sun_region_px": [
+      330,
+      145,
+      890,
+      890
+    ],
+    "process_name": "Replanted.exe",
+    "plant_col_max": 5,
+    "zombie_col_min": 6,
+    "zombie_col_max": 8,
+    "card_sample_size_px": [
+      76,
+      86
+    ]
+  },
+  "plants": {
+    "cards": [
+      {
+        "name": "Sunflower",
+        "role": "economy",
+        "point_px": [
+          224,
+          119
+        ],
+        "cost": 50
+      },
+      {
+        "name": "Peashooter",
+        "role": "offense",
+        "point_px": [
+          330,
+          119
+        ],
+        "cost": 100
+      },
+      {
+        "name": "Potato Mine",
+        "role": "utility",
+        "point_px": [
+          435,
+          119
+        ],
+        "cost": 25
+      },
+      {
+        "name": "Wall-nut",
+        "role": "defense",
+        "point_px": [
+          541,
+          119
+        ],
+        "cost": 50
+      },
+      {
+        "name": "Jalapeno",
+        "role": "utility",
+        "point_px": [
+          646,
+          119
+        ],
+        "cost": 125
+      },
+      {
+        "name": "Squash",
+        "role": "utility",
+        "point_px": [
+          751,
+          119
+        ],
+        "cost": 75
+      }
+    ]
+  },
+  "zombies": {
+    "cards": [
+      {
+        "name": "Grave",
+        "role": "utility",
+        "point_px": [
+          1213,
+          116
+        ],
+        "cost": 50
+      },
+      {
+        "name": "Basic Zombie",
+        "role": "basic",
+        "point_px": [
+          1318,
+          119
+        ],
+        "cost": 25
+      },
+      {
+        "name": "Buckethead Zombie",
+        "role": "armored",
+        "point_px": [
+          1425,
+          119
+        ],
+        "cost": 50
+      },
+      {
+        "name": "Conehead Zombie",
+        "role": "armored",
+        "point_px": [
+          1532,
+          114
+        ],
+        "cost": 75
+      },
+      {
+        "name": "Football Zombie",
+        "role": "heavy",
+        "point_px": [
+          1636,
+          114
+        ],
+        "cost": 150
+      },
+      {
+        "name": "Dancing Zombie",
+        "role": "special",
+        "point_px": [
+          1731,
+          120
+        ],
+        "cost": 300
+      }
+    ],
+    "spawn_col": 8
+  },
+  "bot": {
+    "start_side": "plants",
+    "start_running": true,
+    "start_live_input": false,
+    "collect_sun": true,
+    "capture_fps": 4,
+    "think_interval_seconds": 0.65,
+    "placement_interval_seconds": 2.15,
+    "sun_interval_seconds": 0.62,
+    "post_input_cooldown_seconds": 0.65,
+    "occupancy_threshold": 24.0,
+    "confidence_frames": 2,
+    "mouse": {
+      "move_to_card_seconds": 0.42,
+      "move_to_cell_seconds": 0.56,
+      "move_to_sun_seconds": 0.3,
+      "steps_per_second": 100,
+      "button_hold_seconds": 0.065,
+      "between_card_and_cell_seconds": 0.2
+    },
+    "starting_sun": -1,
+    "sun_value": 0,
+    "placement_confirm_seconds": 2.6,
+    "failed_card_block_seconds": 2.2,
+    "sun_priority_hold_seconds": 0.85,
+    "card_min_saturation": 28.0,
+    "card_min_brightness": 64.0,
+    "card_max_dark_ratio": 0.74,
+    "threat": {
+      "weak": 8.0,
+      "medium": 15.0,
+      "strong": 25.0,
+      "ema_alpha": 0.5,
+      "motion_weight": 1.35
+    },
+    "sun_collection": {
+      "mode": "sendinput_both_sides",
+      "minimum_interval_seconds": 3.0,
+      "maximum_interval_seconds": 5.0,
+      "key_hold_seconds": 0.09,
+      "only_when_running": true,
+      "only_when_live_input": true,
+      "only_when_game_focused": true,
+      "only_on_plant_side": false
+    },
+    "resource_policy": "card_visual_and_placement_confirmation",
+    "card_ready_confirm_frames": 2,
+    "card_not_ready_confirm_frames": 2,
+    "stuck_recovery_seconds": 9.0,
+    "space_before_plant": false,
+    "strategy": {
+      "minimum_sunflowers": 3,
+      "sunflower_priority_rows": [
+        4,
+        0,
+        2,
+        3,
+        1
+      ],
+      "base_defense_priority_rows": [
+        4,
+        0,
+        3,
+        1,
+        2
+      ],
+      "grave_priority_columns": [
+        8,
+        7,
+        6
+      ],
+      "grave_priority_rows": [
+        4,
+        0,
+        2,
+        1,
+        3
+      ],
+      "threat_hold_seconds": 13.0
+    }
+  },
+  "files": {
+    "empty_board": "assets/empty_board.png",
+    "empty_sun_region": "assets/empty_sun_region.png",
+    "log": "PvZVSBot.log",
+    "debug_dir": "debug"
+  }
+}
