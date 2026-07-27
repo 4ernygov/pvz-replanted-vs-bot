@@ -12,6 +12,7 @@ The bot captures the screen, evaluates a 5×9 board, displays a click-through HU
 
 - Native click-through Windows HUD
 - Plant and zombie modes
+- The AI ​​bot plays with a mouse, the player plays with a gamepad
 - Resource auto-collection with `Space` every 3–5 seconds for both sides
 - Minimum of three Sunflowers
 - Baseline Peashooter defense across all five lanes
