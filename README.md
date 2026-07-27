@@ -1,10 +1,10 @@
 # PvZ Replanted VS Bot
 
-An unofficial Windows computer-vision bot for **Plants vs. Zombies: Replanted VS Mode**.
+An unofficial AI bot for **Plants vs. Zombies: Replanted [VS Mode]**.
 
 The bot captures the screen, evaluates a 5×9 board, displays a click-through HUD, and controls the mouse and keyboard through native Windows APIs. It can play either side with separate plant and zombie strategies.
 
-**Current release: v0.1.0**
+**Current release: v0.1**
 
 > This project is experimental. It does not read or modify game memory.
 
@@ -20,8 +20,6 @@ The bot captures the screen, evaluates a 5×9 board, displays a click-through HU
 - Smooth mouse movement
 - Test mode with no real clicks
 - Logs, diagnostics, and screenshots
-- Local Windows build script
-- GitHub Actions Windows build workflow
 
 ## Default environment
 
@@ -39,11 +37,11 @@ The bot captures the screen, evaluates a 5×9 board, displays a click-through HU
 2. Wait for `SELF TEST PASSED` and `BUILD COMPLETED`.
 3. Open `release`.
 4. Start the game and enter VS Mode.
-5. Leave the board empty.
-6. Run `START_BOT.cmd`.
-7. Press `Ctrl+Shift+F6`.
-8. Verify the bot in test mode.
-9. Press `Ctrl+Shift+F11` to enable live input.
+5. Run `START_BOT.cmd`.
+6. Press `Ctrl+Shift+F6`.
+7. Verify the bot in test mode.
+8. Press `Ctrl+Shift+F11` to enable live input.
+9. Enjoy!
 
 Read the complete [User Guide](docs/USER_GUIDE.md).
 
